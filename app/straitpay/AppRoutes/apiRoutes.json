@@ -1,0 +1,83 @@
+{
+    "smartapi": {
+        "base": "/api/straitpay/smartapi"
+    },
+    "dashboard": {
+        "admin": "/api/straitpay/dashboard/admin"
+    },
+    "appusers": {
+        "base": "/api/straitpay/appusers/appusers",
+        "delete": "/api/straitpay/appusers/delete",
+        "import": "/api/straitpay/appusers/appusers/import"
+    },
+    "pagemanifest": {
+        "base": "/api/straitpay/pagemanifest/pagemanifest",
+        "delete": "/api/straitpay/pagemanifest/delete",
+        "import": "/api/straitpay/pagemanifest/pagemanifest/import"
+    },
+    "smartmessagetemplates": {
+        "base": "/api/straitpay/smartmessagetemplates/smartmessagetemplates",
+        "delete": "/api/straitpay/smartmessagetemplates/delete",
+        "import": "/api/straitpay/smartmessagetemplates/smartmessagetemplates/import"
+    },
+    "smartmessages": {
+        "base": "/api/straitpay/smartmessages/smartmessages",
+        "delete": "/api/straitpay/smartmessages/delete",
+        "import": "/api/straitpay/smartmessages/smartmessages/import"
+    },
+    "smartpaymentrequests": {
+        "base": "/api/straitpay/smartpaymentrequests/smartpaymentrequests",
+        "delete": "/api/straitpay/smartpaymentrequests/delete",
+        "import": "/api/straitpay/smartpaymentrequests/smartpaymentrequests/import"
+    },
+    "smartpaymentsettings": {
+        "base": "/api/straitpay/smartpaymentsettings/smartpaymentsettings",
+        "delete": "/api/straitpay/smartpaymentsettings/delete",
+        "import": "/api/straitpay/smartpaymentsettings/smartpaymentsettings/import"
+    },
+    "smartpayments": {
+        "base": "/api/straitpay/smartpayments/smartpayments",
+        "delete": "/api/straitpay/smartpayments/delete",
+        "import": "/api/straitpay/smartpayments/smartpayments/import"
+    },
+    "systemmodulemanifest": {
+        "base": "/api/straitpay/systemmodulemanifest/systemmodulemanifest",
+        "delete": "/api/straitpay/systemmodulemanifest/delete",
+        "import": "/api/straitpay/systemmodulemanifest/systemmodulemanifest/import"
+    },
+    "systemrolebundles": {
+        "base": "/api/straitpay/systemrolebundles/systemrolebundles",
+        "delete": "/api/straitpay/systemrolebundles/delete",
+        "import": "/api/straitpay/systemrolebundles/systemrolebundles/import"
+    },
+    "systemusers": {
+        "base": "/api/straitpay/systemusers/systemusers",
+        "delete": "/api/straitpay/systemusers/delete",
+        "import": "/api/straitpay/systemusers/systemusers/import"
+    },
+    "transactions": {
+        "base": "/api/straitpay/transactions/transactions",
+        "delete": "/api/straitpay/transactions/delete",
+        "import": "/api/straitpay/transactions/transactions/import"
+    },
+    "userbundlerolefunctions": {
+        "base": "/api/straitpay/userbundlerolefunctions/userbundlerolefunctions",
+        "delete": "/api/straitpay/userbundlerolefunctions/delete",
+        "import": "/api/straitpay/userbundlerolefunctions/userbundlerolefunctions/import"
+    },
+    "usermanifest": {
+        "base": "/api/straitpay/usermanifest/usermanifest",
+        "delete": "/api/straitpay/usermanifest/delete",
+        "import": "/api/straitpay/usermanifest/usermanifest/import"
+    },
+    "wallets": {
+        "base": "/api/straitpay/wallets/wallets",
+        "delete": "/api/straitpay/wallets/delete",
+        "import": "/api/straitpay/wallets/wallets/import"
+    },
+    "mosysqlrollback": {
+        "base": "/api/straitpay/mosysqlrollback/mosysqlrollback",
+        "delete": "/api/straitpay/mosysqlrollback/delete",
+        "import": "/api/straitpay/mosysqlrollback/mosysqlrollback/import"
+    }
+}
