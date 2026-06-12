@@ -17,8 +17,7 @@ export async function generateMetadata({ searchParams }) {
       icon: `${hiveRoutes.hiveBaseRoute}/logo.png`
     },    
   };
-}    
-                      
+}            
 
 export default function PageManifestMainProfilePage() {
 
